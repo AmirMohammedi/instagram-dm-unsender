@@ -1,10 +1,40 @@
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="76" alt="">
+
 # Instagram DM Unsender
 
-[![Install with Tampermonkey](https://img.shields.io/badge/Install%20with-Tampermonkey-blue?logo=tampermonkey)](https://github.com/AmirMohammedi/instagram-dm-unsender/releases/latest/download/idmu.user.js)
+**Delete every message you ever sent in an Instagram chat — automatically, one by one, even across tens of thousands of messages.**
 
-A userscript that unsends every message **you** sent in an Instagram DM thread, one at a time, from the newest backwards — built to survive conversations with tens of thousands of messages.
+[![Install](https://img.shields.io/badge/Install-click_here-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://github.com/AmirMohammedi/instagram-dm-unsender/releases/latest/download/idmu.user.js)
+&nbsp;
+[![Userscript](https://img.shields.io/badge/userscript-Tampermonkey_%7C_Violentmonkey-00485B?style=for-the-badge&logo=tampermonkey&logoColor=white)](#install)
 
-It adds a small draggable panel to Instagram Web with a start/stop button, live counters and a status line. Everything runs in your browser against the normal Instagram UI: there is no server, no API token and no third party involved.
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla,_no_dependencies-F7DF1E?logo=javascript&logoColor=black)
+![No server](https://img.shields.io/badge/runs-100%25_in_your_browser-2ea44f)
+![License](https://img.shields.io/github/license/AmirMohammedi/instagram-dm-unsender?color=blue)
+![Release](https://img.shields.io/github/v/release/AmirMohammedi/instagram-dm-unsender)
+
+</div>
+
+Instagram gives you no way to bulk-delete your own messages. You can unsend them one at a time, by hand, forever — or install this.
+
+It adds a small draggable panel to Instagram Web with a start/stop button, live counters and a status line. Click once and walk away: it unsends your messages from newest to oldest, pages through the whole history by itself, and keeps going where lesser scripts give up.
+
+<div align="center">
+
+### Why this one
+
+</div>
+
+| | |
+|---|---|
+| 🧹 **Clears the whole thread** | Pages back through the entire conversation, not just what is on screen |
+| 🐘 **Survives huge chats** | Built and tested against threads with tens of thousands of messages |
+| 🧠 **Knows when it is really done** | Confirms the top of the thread four times — it does not stop early and lie |
+| 🐢 **Plays it safe** | Paces requests with jitter and backs off the moment Instagram rate-limits |
+| 🔒 **Private by design** | No server, no API key, no third party — everything runs in your own browser |
+| 🪶 **One file, zero dependencies** | A single `@grant none` userscript you can read top to bottom |
 
 <br>
 
@@ -103,6 +133,14 @@ Written for Instagram Web in an up-to-date Chromium or Firefox, driven by Violen
 
 ## Author
 
-Written and maintained by **Amir Elcharif Mohammedi** — [github.com/amirMohammedi](https://github.com/amirMohammedi)
+<div align="center">
 
-Copyright © 2026 Amir Elcharif Mohammedi.
+Written and maintained by **Amir Elcharif Mohammedi**
+
+[![GitHub](https://img.shields.io/badge/GitHub-AmirMohammedi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmirMohammedi)
+
+If it saved you from a few thousand clicks, a ⭐ is appreciated.
+
+Copyright © 2026 Amir Elcharif Mohammedi · MIT License
+
+</div>
